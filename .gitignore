@@ -1,0 +1,5 @@
+# Nunca subir credenciales ni respaldos reales
+.env
+respaldos/
+*.log
+__pycache__/
